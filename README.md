@@ -1,2 +1,2 @@
 # rpi5_yocto_udemy
-Contains Src code for udemy lecture"Applied yocto prjt"
+Contains source code for the Udemy lecture "Applied Yocto Project using Raspberry Pi 5"
